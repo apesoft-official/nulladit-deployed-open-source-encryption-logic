@@ -5,7 +5,7 @@ Publish only reviewed encryption source corresponding to verified deployed relea
 All changes must preserve the repository's trust boundary and distinguish design intent from verified results.
 
 ## Aurora Covenant boundary
-The original eight NULLADIT contracts remain the constitutional base. Aurora Covenant is a proposed subordinate release registry only; it does not itself verify source-to-binary correspondence or establish cryptographic safety. NODSEL continues to document actual deployed encryption logic only after independent provenance and release verification. No repository publication constitutes governance approval or deployment.
+The original eight NULLADIT contracts remain the constitutional base. Aurora Covenant is a subordinate release registry deployed in the restricted founding graph, with receipt and runtime native hash reconciled by project CI at chain-324 block 73141656; it does not itself verify source-to-binary correspondence or establish cryptographic safety. NODSEL continues to document actual deployed encryption logic only after independent provenance and release verification. No repository publication constitutes governance approval or deployment.
 
 
 ## Wallet authentication and pool-observation boundary
