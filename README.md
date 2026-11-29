@@ -47,3 +47,7 @@ See the [NULL22 Representation and Node Service Compensation policy](TOKEN-REPRE
 NSELCBA is a separate research-only operator-compensation attestation, not encryption logic or an integrated client release. The successful standalone deployment receipt and runtime native hash were reconciled by project CI at chain-324 block 73141656 on November 28, 2026; independent review and production integration remain outstanding. Do not redeploy the contract. It is documented in [PELAVIUM](https://github.com/apesoft-official/nulladit-pelavium/tree/main/research) and the private NULLADIT Core. It is not part of NODSEL's deployed-encryption source, release manifest, or source-to-artifact mapping.
 
 See [the consolidated deployment and whitepaper bulletin](WHITEPAPER-DEPLOYMENT-UPDATE-2026-11-28.md) for recorded addresses and evidence limitations. No mining or production activation is implied.
+
+## Security and assurance
+
+See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review framework, release requirements and current limits of assurance. Readiness is not independent certification or attestation.
