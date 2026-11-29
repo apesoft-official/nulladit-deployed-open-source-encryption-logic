@@ -48,6 +48,10 @@ NSELCBA is a separate research-only operator-compensation attestation, not encry
 
 See [the consolidated deployment and whitepaper bulletin](WHITEPAPER-DEPLOYMENT-UPDATE-2026-11-28.md) for recorded addresses and evidence limitations. No mining or production activation is implied.
 
+## Hybrid messaging integration status (November 29, 2026)
+
+A private isolated integration fixture has passed a hybrid messaging test. It does not establish deployed encryption, a signed release, or source-to-artifact parity. Signed NODSEL promotion remains pending; see the [evidence boundary](HYBRID-MESSAGING-INTEGRATION-UPDATE-2026-11-29.md).
+
 ## Security and assurance
 
 See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review framework, release requirements and current limits of assurance. Readiness is not independent certification or attestation.
