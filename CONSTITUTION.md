@@ -29,3 +29,10 @@ Apesoft shall not market or describe NULL22 as legal tender, government-issued m
 Reward-eligible Proof-of-Service participation is voluntary. An operator choosing to participate must expressly accept the applicable NULL22-denominated reward terms. The intended service-for-token arrangement may be described as barter-like or non-cash consideration, but repository text and proof receipts do not determine legal or tax treatment. Agreed reward quantities do not displace legally required valuation, tax, securities, or other obligations. Electricity and bandwidth costs may inform an operator's decision whether to participate; they do not themselves establish token value, fair market value, or legal adequacy.
 
 See [TOKEN-REPRESENTATION-AND-NODE-REWARDS.md](TOKEN-REPRESENTATION-AND-NODE-REWARDS.md) for the full policy and official CRA/CSA references. This documentation does not amend deployed contracts or existing node agreements and does not prove operator assent.
+
+
+## Node autonomy and research boundary
+
+Scheduled research agents may investigate post-quantum options and report cited evidence, reproducible test results, and limitations for project-lead review. NODSEL records actual deployed encryption only after source, artifact, and release evidence is reconciled; agent output, a passing test, or governance approval alone does not compel installation. Node operators choose whether and when to adopt compatible releases, and users are intended to select nodes based on accurate version and service information.
+
+The intended reward design requires verifiable service supporting eligible genuine human-originated messages. Synthetic traffic and unverifiable claims do not qualify. Availability challenges alone prove reachability only; any separate availability rewards need an approved cap and cannot become the primary basis for substantial rewards without eligible human-message service. This repository documents encryption provenance and does not itself implement or prove reward enforcement.
