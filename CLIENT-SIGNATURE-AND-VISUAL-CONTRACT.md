@@ -22,7 +22,7 @@ Do not promise that a wallet signature encrypts or decrypts messages. It proves 
 
 Use the loon identity and the established NULLADIT palette: warm paper/cream, deep ink/navy, lake blue, loon red, and teal. Prefer square panels, crisp borders, restrained offset pixel shadows, and monospaced labels with readable serif body text. Use red with a teal edge to distinguish selected tabs and the current read-aloud highlight. Keep status colors semantically consistent, with readable contrast, keyboard focus, and reduced-motion support. Avoid generic rounded glass panels, gradients, decorative emoji logos, remote font fetches, and animation that hides security state.
 
-These are presentation rules only. CSS, accessibility text, and explanatory copy must not replace wallet verification, authenticated encryption, strict origin handling, endpoint validation, replay protection, or release review.
+These are presentation rules only. CSS, accessibility text, and explanatory copy must not replace wallet verification, authenticated encryption, strict origin handling, endpoint validation, replay protection, or release review. Fonts must come from the visitor's local system or be bundled and served from the NULLADIT origin. Palette colors and theme effects must be implemented as local CSS values. Never fetch fonts, stylesheets, images, color themes, analytics, or trackers from third-party hosts, because such requests disclose the visitor's IP address and request metadata to that provider. Do not add remote font imports, external theme/CDN resources, or third-party asset URLs. Assess and disclose infrastructure or hosting providers that separately process connection metadata.
 
 ## Release evidence NODSEL expects
 
