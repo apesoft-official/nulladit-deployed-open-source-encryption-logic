@@ -56,6 +56,10 @@ See [the consolidated deployment and whitepaper bulletin](WHITEPAPER-DEPLOYMENT-
 
 A private isolated integration fixture has passed a hybrid messaging test. It does not establish deployed encryption, a signed release, or source-to-artifact parity. Signed NODSEL promotion remains pending; see the [evidence boundary](HYBRID-MESSAGING-INTEGRATION-UPDATE-2026-11-29.md).
 
+## Client signing and visual contract
+
+See [the client signature and visual contract](CLIENT-SIGNATURE-AND-VISUAL-CONTRACT.md) for user-readable wallet prompts, security-preserving NULLADIT presentation, and release evidence expectations. This is an engineering requirement, not proof of deployment or an encryption change.
+
 ## Security and assurance
 
 See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review framework, release requirements and current limits of assurance. Readiness is not independent certification or attestation.
