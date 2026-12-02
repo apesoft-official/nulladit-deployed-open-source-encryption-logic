@@ -1,0 +1,3 @@
+# VORTICAVIUM V1 — research-branch provenance notice
+
+Founder decision: retain evenly spaced fixed-rate cryptographic refreshes for initial V1, both devices online. Random budgets, stochastic acceleration and compression experiments are not approved deployed encryption. The fixed-rate staging label and lease alone do not demonstrate actual refresh timing. Require exact reviewed implementation, measured timing/interoperability evidence, release provenance and applicable owner-signed on-chain promotion before representing any V1 feature as deployed. No deployed source, manifest, contract or production record is changed by this notice. Research: https://github.com/apesoft-official/nulladit-pelavium/blob/research/vorticavium/research/vorticavium/EXPERIMENT-003.md .
