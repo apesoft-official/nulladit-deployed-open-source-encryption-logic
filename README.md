@@ -10,6 +10,10 @@ For each verified deployed revision, publish the relevant source, algorithm and 
 ## Scope
 Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. Never publish production secrets or proprietary node internals.
 
+## Explanatory notes
+
+[Exact Transit and deployed encryption provenance](docs/EXACT-TRANSIT.md) describes NULLADIT's candidate history-import rule and the evidence required for a deployed release entry.
+
 ## Evidence status
 This repository's purpose is not itself evidence of source-to-release parity. Until matching source, manifests and verification results are published, that parity remains unverified.
 
