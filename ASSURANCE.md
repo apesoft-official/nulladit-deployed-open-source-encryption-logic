@@ -8,9 +8,9 @@ Published encryption logic: reproducibility, versioned specifications, test vect
 ## Assurance targets
 - AICPA SOC 2 Security, Availability, Processing Integrity, Confidentiality and Privacy.
 - ISO/IEC 27001, 27002, 27005, 27701, and applicable cloud controls (27017/27018); ISO 22301 and ISO/IEC 27031 continuity.
-- NIST CSF 2.0 and SSDF; OWASP ASVS, API Security, smart contract and mobile guidance where applicable; CIS Controls and relevant benchmarks.
+- NIST CSF 2.0 and SSDF [1]; OWASP ASVS, API Security, smart contract and mobile guidance where applicable; CIS Controls and relevant benchmarks.
 - OpenSSF Scorecard, SLSA, SBOM, dependency review and verifiable software release provenance.
-- NIST FIPS 203/204/205 and relevant IETF specifications where applicable; independent cryptographic review; FIPS 140-3 only where required.
+- NIST FIPS 203/204/205 [2–4] and relevant IETF specifications where applicable; independent cryptographic review; FIPS 140-3 only where required.
 - WCAG 2.2 and applicability review of PIPEDA, BC PIPA, GDPR and relevant market requirements.
 
 ## Continuous review
@@ -27,3 +27,18 @@ Independent auditors and certification bodies determine formal outcomes; legal a
 
 ## Endpoint confidentiality scope
 Browser-only messaging cannot guarantee confidentiality against full compromise of the browser that composes or displays plaintext. NULLADIT's proposed high-assurance mode separates sensitive message handling from the browser using an independently trusted endpoint. This is a design and assurance target, not a claim of implementation, deployment, independent review or immunity to endpoint compromise. Browser hardening remains required in all modes.
+
+
+## References and attribution
+
+The following primary publications support the referenced secure-development and post-quantum algorithm review targets. NULLADIT's release gates, evidence taxonomy and deployment assessments are project-specific requirements, not results established by these publications. No third-party implementation or code is incorporated by this documentation update.
+
+[1] Murugiah Souppaya, Karen Scarfone, and Donna Dodson. (February 2022). *Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities*. NIST Special Publication 800-218, National Institute of Standards and Technology. DOI: https://doi.org/10.6028/NIST.SP.800-218. [Official record](https://csrc.nist.gov/pubs/sp/800/218/final). This is a secure-development practices framework, not a NULLADIT audit or certification.
+
+[2] National Institute of Standards and Technology. (August 13, 2024). *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203. DOI: https://doi.org/10.6028/NIST.FIPS.203. [Official record and potential errata](https://csrc.nist.gov/pubs/fips/203/final). Specifies ML-KEM for key establishment, not a complete messaging protocol.
+
+[3] National Institute of Standards and Technology. (August 13, 2024). *Module-Lattice-Based Digital Signature Standard*. FIPS 204. DOI: https://doi.org/10.6028/NIST.FIPS.204. [Official record and potential errata](https://csrc.nist.gov/pubs/fips/204/final). Specifies ML-DSA digital signatures.
+
+[4] National Institute of Standards and Technology. (August 13, 2024). *Stateless Hash-Based Digital Signature Standard*. FIPS 205. DOI: https://doi.org/10.6028/NIST.FIPS.205. [Official publication record](https://csrc.nist.gov/pubs/fips/205/final). Specifies SLH-DSA digital signatures.
+
+Algorithm standardization does not establish that a given implementation is compliant, validated, deployed, free from implementation defects, or secure in a particular composition. Review current official errata before making implementation or conformity claims. No NIST endorsement is implied.
