@@ -63,3 +63,9 @@ See [the client signature and visual contract](CLIENT-SIGNATURE-AND-VISUAL-CONTR
 ## Security and assurance
 
 See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review framework, release requirements and current limits of assurance. Readiness is not independent certification or attestation.
+
+## San Francisco messenger migration
+
+Apesoft selected `sfo3.nulladit.org` for the San Francisco messenger gateway. The NOMC website build controls the default gateway and the user's gateway selection. Two private staging gateways passed health checks on the patched image. Public cutover, a paid-wallet message decrypted and acknowledged by its recipient, and Aurora Passage activation on this origin remain unverified.
+
+NODSEL's deployed-encryption record requires the running artifact to match its reviewed encryption source. A change of gateway hostname supplies no such evidence. [NOMC gateway configuration](https://github.com/apesoft-official/nulladit-opensource-messenger-client#build-the-browser-client-without-a-bundler) · [Aurora Passage candidate test results](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/main/docs/proposals/aurora-passage-test-results.md)
