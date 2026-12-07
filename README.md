@@ -10,6 +10,12 @@ For each verified deployed revision, publish the relevant source, algorithm and 
 ## Scope
 Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. Never publish production secrets or proprietary node internals.
 
+## Mathematical verification
+
+See [NODSEL mathematical verification](formal/README.md) for the Lean theorems,
+their assumptions, the command to reproduce each result, and the evidence required
+to connect those results to a deployed release.
+
 ## Evidence status
 This repository's purpose is not itself evidence of source-to-release parity. Until matching source, manifests and verification results are published, that parity remains unverified.
 

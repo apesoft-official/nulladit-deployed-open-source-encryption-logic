@@ -34,4 +34,20 @@ jobs:
           echo "$RUNNER_TEMP/${archive%.tar.zst}/bin" >> "$GITHUB_PATH"
       - name: Verify Lean proofs
         shell: bash
-        run: lean -DwarningAsError=true formal/PublicationEvidence.lean
+        run: |
+          lean -DwarningAsError=true formal/PublicationEvidence.lean
+          {
+            echo '### NODSEL publication-evidence theorems'
+            echo
+            echo 'Checked commit: `'"$(git rev-parse HEAD)"'`'
+            echo
+            echo 'Compiler: `'"$(cat lean-toolchain)"'`'
+            echo
+            echo '- `rejectsMissingEvidence`'
+            echo '- `requiresExactVerifiedBinding`'
+            echo '- `rejectsAnyMismatch`'
+            echo
+            echo 'Allowed axiom: `propext`'
+            echo
+            echo 'Scope: the release-evidence model.'
+          } >> "$GITHUB_STEP_SUMMARY"
