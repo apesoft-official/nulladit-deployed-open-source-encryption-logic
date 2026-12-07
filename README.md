@@ -15,6 +15,12 @@ This repository's purpose is not itself evidence of source-to-release parity. Un
 
 All contributions follow the [engineering constitution](CONSTITUTION.md).
 
+## NOMC wallet regression evidence
+
+On December 7, 2026, the NULLADIT Open-Source Messenger Client (NOMC), maintained by Apesoft, passed one million synthetic wallet scenarios after a balance-chain validation fix. The run included 25,000 encrypted-message round-trip scenarios. It covered NOMC's browser-client code with simulated wallet and chain inputs. NODSEL's deployed encryption provenance and live gateway acceptance require their own evidence.
+
+[Published wallet regression results](https://nulladit.org/documents/wallet-regression-2026-12-07.html) · [NOMC source and fix in PR #172](https://github.com/apesoft-official/nulladit-opensource-messenger-client/pull/172) · [NOMC MIT License](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/main/LICENSE) · [NODSEL Apache License 2.0](LICENSE)
+
 ## Research and voluntary adoption
 
 Scheduled research agents investigate post-quantum options and provide cited findings, reproducible tests, and limitations for project-lead review. Research remains separate from deployed encryption. A new candidate appears here as deployed logic only after its exact source, artifact, release, and evidence are reconciled. Node operators decide whether and when to install compatible updates; users are intended to choose which nodes they trust. No research result or governance approval silently forces adoption. See [the research and optional-update policy](https://github.com/apesoft-official/nulladit-pelavium/blob/main/RESEARCH-AND-OPTIONAL-UPDATES.md).
