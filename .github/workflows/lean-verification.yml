@@ -1,0 +1,37 @@
+name: Lean verification
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Lean verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean compiler
+        shell: bash
+        run: |
+          release=v4.19.0
+          test "$(cat lean-toolchain)" = "leanprover/lean4:$release"
+          archive="lean-${release#v}-linux.tar.zst"
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/leanprover/lean4/releases/download/$release/$archive" \
+            --output "$archive"
+          printf '%s  %s\n' 6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe "$archive" \
+            | sha256sum --check
+          tar --zstd -xf "$archive"
+          echo "$RUNNER_TEMP/${archive%.tar.zst}/bin" >> "$GITHUB_PATH"
+      - name: Verify Lean proofs
+        shell: bash
+        run: lean -DwarningAsError=true formal/PublicationEvidence.lean
