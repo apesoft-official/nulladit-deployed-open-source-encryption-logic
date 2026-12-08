@@ -25,6 +25,8 @@ On December 7, 2026, the NULLADIT Open-Source Messenger Client (NOMC), maintaine
 
 Scheduled research agents investigate post-quantum options and provide cited findings, reproducible tests, and limitations for project-lead review. Research remains separate from deployed encryption. A new candidate appears here as deployed logic only after its exact source, artifact, release, and evidence are reconciled. Node operators decide whether and when to install compatible updates; users are intended to choose which nodes they trust. No research result or governance approval silently forces adoption. See [the research and optional-update policy](https://github.com/apesoft-official/nulladit-pelavium/blob/main/RESEARCH-AND-OPTIONAL-UPDATES.md).
 
+**Research-only cross-reference:** [NULLADIT Quanographics](https://github.com/apesoft-official/nulladit-pelavium/blob/main/research/QUANOGRAPHICS.md) is Apesoft Canada's quantum-inspired research programme investigating endpoint-private observations and shared randomness. Quanographic is the adjective used for this research. The linked PELAVIUM charter defines the threat model and evidence limits; it is not a deployed encryption specification, production dependency, or security guarantee.
+
 ## The architecture of trust
 Privacy is not a privilege conferred by an intermediary. NULLADIT seeks to make confidential communication an architectural property rather than a promise of institutional discretion. Independent operation, verifiable cryptography and interoperable clients are complementary goals, not substitutes for security review. No system is invulnerable; claims must follow evidence.
 
