@@ -8,7 +8,7 @@ Trust in cryptography should rest on inspectable algorithms, implementations and
 For each verified deployed revision, publish the relevant source, algorithm and parameter specifications, test vectors, dependency versions, security assumptions, limitations and a mapping to deployed release identifiers and artifact hashes. Distinguish source inspection from proof that a particular binary corresponds to that source.
 
 ## Scope
-Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. Never publish production secrets or proprietary node internals.
+Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. For Apesoft Canada's **NULLADIT Quanographics** (Quanographic research), see the [canonical PELAVIUM research charter](https://github.com/apesoft-official/nulladit-pelavium/blob/main/research/QUANOGRAPHICS.md). This is a separate research programme, not evidence of deployed encryption or established security guarantees. Never publish production secrets or proprietary node internals.
 
 ## Evidence status
 This repository's purpose is not itself evidence of source-to-release parity. Until matching source, manifests and verification results are published, that parity remains unverified.
