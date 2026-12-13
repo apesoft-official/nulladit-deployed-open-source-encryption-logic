@@ -1,0 +1,26 @@
+{
+  "observed_date_utc": "2026-12-13",
+  "scope": "SFO3 Aurora Passage staging preflight",
+  "release": "e379cd034104f9d9f40fbf09290d02e2cf4ca866",
+  "gateway": "https://staging-node.nulladit.org/ratchet/v3/config",
+  "receipt_key_sha256": "656bd7de39883cb747ed1c174d783acb4a5995ced1517f803c120f6bc216b8ac",
+  "configuration_sha256": "8bfa1d5705c7f7b358d241455f1138ab575c3fde0b1db478d86cf3b1d320df13",
+  "public_sources": [
+    {
+      "path": "/browser/gateway-transport-v3.mjs",
+      "git_blob": "d921949855c1c548e36bd98980c67db400926790",
+      "sha256": "f992956d1db322e812677c825ac16e1d5e813b222c54c37670163a40048894d0"
+    },
+    {
+      "path": "/mobile-staging/app.js",
+      "git_blob": "158a780a5eb1e08573adda8b04a4c785141d90f9",
+      "sha256": "d79740e7fe1fe9ffb52eb763ead183549606b429dcf62b652aef0f793ea0e59f"
+    }
+  ],
+  "production_route_observation": {
+    "url": "https://node.nulladit.org/ratchet/v3/config",
+    "http_status": 404
+  },
+  "production_exchange_verified": false,
+  "provider_binary_verified": false
+}
