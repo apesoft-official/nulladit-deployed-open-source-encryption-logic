@@ -11,7 +11,12 @@ For each verified deployed revision, publish the relevant source, algorithm and 
 Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. Never publish production secrets or proprietary node internals.
 
 ## Evidence status
-This repository's purpose is not itself evidence of source-to-release parity. Until matching source, manifests and verification results are published, that parity remains unverified.
+
+**December 13, 2026 · [Aurora Passage on SFO3](aurora/staging/e379cd0/README.md)** is live in public staging. The preflight and browser transport matched release `e379cd0` byte for byte. The gateway advertises X25519 with Kyber1024 for initial key agreement and an X25519 Double Ratchet with ML-KEM-768 for ongoing key updates. Both production flags are false.
+
+[Inspect the public transport](aurora/staging/e379cd0/source/browser/gateway-transport-v3.mjs) · [Check the release hashes](aurora/staging/e379cd0/manifest.json) · [Reproduce the comparison](aurora/staging/e379cd0/README.md#reproduce-the-check)
+
+These two browser assets retain their [original license](aurora/staging/e379cd0/source/LICENSE). The cryptographic provider, running gateway binary and production wallet conversations remain outside the verified scope.
 
 All contributions follow the [engineering constitution](CONSTITUTION.md).
 
@@ -72,6 +77,6 @@ See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review fra
 
 ## San Francisco messenger migration
 
-Apesoft selected `sfo3.nulladit.org` for the San Francisco messenger gateway. The NOMC website build controls the default gateway and the user's gateway selection. Two private staging gateways passed health checks on the patched image. Public cutover, a paid-wallet message decrypted and acknowledged by its recipient, and Aurora Passage activation on this origin remain unverified.
+SFO3 hosts separate services for the wallet gateway and [Aurora staging](aurora/staging/e379cd0/README.md). On December 13 the public staging gateway passed the browser preflight. The wallet gateway at `node.nulladit.org` returned HTTP 404 for the same ratchet configuration route. Aurora delivery and recipient decryption through the production wallet client remain unverified.
 
 NODSEL's deployed-encryption record requires the running artifact to match its reviewed encryption source. A change of gateway hostname supplies no such evidence. [NOMC gateway configuration](https://github.com/apesoft-official/nulladit-opensource-messenger-client#build-the-browser-client-without-a-bundler) · [Aurora Passage candidate test results](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/main/docs/proposals/aurora-passage-test-results.md)

@@ -1,0 +1,15 @@
+{
+  "service": "NULLADIT",
+  "suite": "nulladit-ratchet-multidevice-v3",
+  "crypto_profile": {
+    "id": "nulladit-signal-hybrid-v3-kyber1024-spqr-mlkem768",
+    "handshake_classical": "X25519",
+    "handshake_post_quantum": "Kyber1024-round3-pre-FIPS-203",
+    "continuous_classical": "X25519-Double-Ratchet",
+    "continuous_post_quantum": "SPQR-v1-ML-KEM-768",
+    "production_approved": false
+  },
+  "receipt_public": "74kGOH6IG8/bMVtyU6bt6jE5Rhvwidf16e5QPSkK4CU=",
+  "release": "e379cd034104f9d9f40fbf09290d02e2cf4ca866",
+  "production": false
+}
