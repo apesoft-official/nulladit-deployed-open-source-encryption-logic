@@ -10,13 +10,21 @@ For each verified deployed revision, publish the relevant source, algorithm and 
 ## Scope
 Hybrid elliptic-curve and lattice-based cryptography belongs here only to the extent actually deployed and verified. Experimental PELAVIUM constructions belong in their separate research repository until adopted and deployed. Never publish production secrets or proprietary node internals.
 
-## Evidence status
+<a id="evidence-status"></a>
 
-**December 13, 2026 · [Aurora Passage on SFO3](aurora/staging/e379cd0/README.md)** is live in public staging. The preflight and browser transport matched release `e379cd0` byte for byte. The gateway advertises X25519 with Kyber1024 for initial key agreement and an X25519 Double Ratchet with ML-KEM-768 for ongoing key updates. Both production flags are false.
+## Production — what carries messages now
 
-[Inspect the public transport](aurora/staging/e379cd0/source/browser/gateway-transport-v3.mjs) · [Check the release hashes](aurora/staging/e379cd0/manifest.json) · [Reproduce the comparison](aurora/staging/e379cd0/README.md#reproduce-the-check)
+Check [Active Nodes](https://nulladit.org/?client=1&view=active-nodes) for each gateway’s current status and the [December 14, 2026 configuration record](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/1585aa705516c4beb55c2b09f296465ef18953a8/docs/active-nodes.md#L5-L9) for the dated observation. The production configuration endpoint responded on December 14. The archived HTTP 404 applies only to the December 13 check.
 
-These two browser assets retain their [original license](aurora/staging/e379cd0/source/LICENSE). The cryptographic provider, running gateway binary and production wallet conversations remain outside the verified scope.
+A gateway can advertise a production-approved profile without proving which keys two devices used. No final public implementation here has been matched to the running production client, provider and gateway. Independent verification of a live exchange is still missing.
+
+## Staging — what is being tested
+
+The [December 13 staging record](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/README.md) covers a separate test build. The December 14 recheck matched the hosted browser preflight, transport and test configuration to the archived hashes and profile. Both production flags were false. The snapshot names the algorithms. It does not include the ratchets that refresh conversation keys.
+
+[Browser transport](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/source/browser/gateway-transport-v3.mjs) · [Profile and flags](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/gateway.json#L3-L14) · [Release hashes](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/manifest.json) · [Reproduce the comparison](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/README.md#reproduce-the-check) · [Test cases](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/staging.test.mjs)
+
+The two browser assets retain their [original license](https://github.com/apesoft-official/nulladit-deployed-open-source-encryption-logic/blob/86d6268e70f7766874fbb87ba13f144331f639a8/aurora/staging/e379cd0/source/LICENSE).
 
 All contributions follow the [engineering constitution](CONSTITUTION.md).
 
@@ -75,8 +83,9 @@ See [the client signature and visual contract](CLIENT-SIGNATURE-AND-VISUAL-CONTR
 
 See [NULLADIT assurance and security readiness](ASSURANCE.md) for the review framework, release requirements and current limits of assurance. Readiness is not independent certification or attestation.
 
-## San Francisco messenger migration
+<a id="san-francisco-messenger-migration"></a>
 
-SFO3 hosts separate services for the wallet gateway and [Aurora staging](aurora/staging/e379cd0/README.md). On December 13 the public staging gateway passed the browser preflight. The wallet gateway at `node.nulladit.org` returned HTTP 404 for the same ratchet configuration route. Aurora delivery and recipient decryption through the production wallet client remain unverified.
+## Related client documentation
 
-NODSEL's deployed-encryption record requires the running artifact to match its reviewed encryption source. A change of gateway hostname supplies no such evidence. [NOMC gateway configuration](https://github.com/apesoft-official/nulladit-opensource-messenger-client#build-the-browser-client-without-a-bundler) · [Aurora Passage candidate test results](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/main/docs/proposals/aurora-passage-test-results.md)
+- [Build the browser client](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/1585aa705516c4beb55c2b09f296465ef18953a8/README.md#build-the-browser-client-without-a-bundler)
+- [Historical proposal test results](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/1585aa705516c4beb55c2b09f296465ef18953a8/docs/proposals/aurora-passage-test-results.md) cover a separate candidate. They do not verify the current production release.
