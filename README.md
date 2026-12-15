@@ -17,9 +17,13 @@ Hybrid elliptic-curve and lattice-based cryptography belongs here only to the ex
 
 <a id="evidence-status"></a>
 
-## Production — what carries messages now
+## Production — Aurora Passage on SFO3
 
-Check [Active Nodes](https://nulladit.org/?client=1&view=active-nodes) for each gateway’s current status and the [December 14, 2026 configuration record](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/1585aa705516c4beb55c2b09f296465ef18953a8/docs/active-nodes.md#L5-L9) for the dated observation. The production configuration endpoint responded on December 14. The archived HTTP 404 applies only to the December 13 check.
+On December 15, 2026, the [San Francisco production gateway](https://node.nulladit.org/ratchet/v3/config) reported release `4b696f5e967b0f8307cfc74e0b375d43e8700153` with `production` and `production_approved` both true. Its Aurora Passage profile, `nulladit-ordinary-mlkem768-x25519-signal-spqr-v1`, combines X25519 with the lattice-based post-quantum mechanism ML-KEM-768 for key agreement. It specifies the X25519 Double Ratchet and SPQR v1 with ML-KEM-768 for ongoing key updates.
+
+The [standard public client](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/6216a10aa3dfe7c6e9777c13a45109aba197f7bf/src/aurora-provider.js) ships without the Aurora provider. It uses [Classical v1](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/6216a10aa3dfe7c6e9777c13a45109aba197f7bf/src/crypto.js#L67-L116) with X25519 and AES-256-GCM. See [NULLADIT encryption and message labels](https://nulladit.org/encryption/) to interpret the profile shown for a particular message.
+
+Check [Active Nodes](https://nulladit.org/?client=1&view=active-nodes) for each gateway’s current status and the [December 14, 2026 configuration record](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/1585aa705516c4beb55c2b09f296465ef18953a8/docs/active-nodes.md#L5-L9) for the dated observation. The December 15 recheck matched the December 14 configuration. The archived HTTP 404 applies only to December 13.
 
 A gateway can advertise a production-approved profile without proving which keys two devices used. No final public implementation here has been matched to the running production client, provider and gateway. Independent verification of a live exchange is still missing.
 
@@ -82,7 +86,7 @@ NSELCBA is a separate research-only operator-compensation attestation, not encry
 
 See [the consolidated deployment and whitepaper bulletin](WHITEPAPER-DEPLOYMENT-UPDATE-2026-11-28.md) for recorded addresses and evidence limitations. No mining or production activation is implied.
 
-## Hybrid messaging integration status (November 29, 2026)
+## Historical hybrid messaging test (November 29, 2026)
 
 A private isolated integration fixture has passed a hybrid messaging test. It does not establish deployed encryption, a signed release, or source-to-artifact parity. Signed NODSEL promotion remains pending; see the [evidence boundary](HYBRID-MESSAGING-INTEGRATION-UPDATE-2026-11-29.md).
 

@@ -1,5 +1,7 @@
 # Hybrid Messaging Test Status - 2026-11-29
 
+> **Historical record.** This report describes the November 29, 2026 test. See [NULLADIT encryption today](https://nulladit.org/encryption/) for the December SFO3 production profile and the separate status of the standard browser client.
+
 ## Integration result
 
 A bidirectional hybrid-encrypted message exchange between two temporary wallets passed in an isolated research fixture. The test covered elliptic-curve and lattice-based hybrid encryption, recipient-side decryption, dual-signature authentication, unauthorized-wallet rejection, replay rejection, tampered-signature rejection, and one-time prekey consumption. It completed in 0.347 seconds with zero errors.
