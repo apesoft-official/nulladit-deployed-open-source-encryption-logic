@@ -2,6 +2,9 @@
 
 **Deployed cryptography · Public accountability**
 
+> [!WARNING]
+> **[nulladit.org](https://nulladit.org/) is the only domain Apesoft Canada will ever use to offer NULLADIT, including enterprise access.** Treat any other domain claiming to offer NULLADIT on our behalf as malicious. See our [official domain notice and guidance on impersonation](https://github.com/apesoft-official/nulladit-opensource-messenger-client/blob/main/README.md#official-nulladit-domain).
+
 Trust in cryptography should rest on inspectable algorithms, implementations and evidence, not on the reputation of their author. NODSEL is the designated public record of the actual encryption logic users of updated NULLADIT releases are trusting.
 
 ## Publication standard
